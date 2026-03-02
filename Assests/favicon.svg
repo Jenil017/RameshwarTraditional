@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="gGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8C96A"/>
+      <stop offset="50%" style="stop-color:#C9A84C"/>
+      <stop offset="100%" style="stop-color:#9A7020"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="64" height="64" rx="8" fill="#080604"/>
+  <!-- Border frame -->
+  <rect x="6" y="6" width="52" height="52" rx="4" fill="none" stroke="url(#gGrad)" stroke-width="1.5"/>
+  <rect x="9" y="9" width="46" height="46" rx="2" fill="none" stroke="url(#gGrad)" stroke-width="0.5" opacity="0.3"/>
+  <!-- Letter R -->
+  <text x="32" y="47" font-family="'Playfair Display', Georgia, serif" 
+        font-size="38" font-weight="700" font-style="italic"
+        fill="url(#gGrad)" text-anchor="middle">R</text>
+  <!-- Top diamond -->
+  <polygon points="32,5 34,2 32,0 30,2" fill="#C9A84C" opacity="0.6"/>
+  <!-- Bottom diamond -->
+  <polygon points="32,64 34,61 32,58 30,61" fill="#C9A84C" opacity="0.6"/>
+</svg>

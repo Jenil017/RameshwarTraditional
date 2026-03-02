@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8C96A"/>
+      <stop offset="50%" style="stop-color:#C9A84C"/>
+      <stop offset="100%" style="stop-color:#9A7020"/>
+    </linearGradient>
+    <linearGradient id="goldGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:rgba(201,168,76,0)"/>
+      <stop offset="50%" style="stop-color:rgba(201,168,76,0.5)"/>
+      <stop offset="100%" style="stop-color:rgba(201,168,76,0)"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Decorative left flourish -->
+  <path d="M 28 60 Q 38 40, 55 42 Q 45 48, 42 60 Q 45 72, 55 78 Q 38 80, 28 60 Z" 
+        fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.6"/>
+  <circle cx="28" cy="60" r="2" fill="#C9A84C" opacity="0.5"/>
+  
+  <!-- Monogram R with decorative border -->
+  <rect x="52" y="18" width="64" height="84" rx="4" ry="4" 
+        fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <rect x="56" y="22" width="56" height="76" rx="2" ry="2" 
+        fill="none" stroke="url(#goldGrad)" stroke-width="0.5" opacity="0.4"/>
+  
+  <!-- Letter R -->
+  <text x="84" y="82" font-family="'Playfair Display', Georgia, serif" 
+        font-size="62" font-weight="700" font-style="italic"
+        fill="url(#goldGrad)" text-anchor="middle">R</text>
+  
+  <!-- Small diamond accent -->
+  <polygon points="84,16 87,12 84,8 81,12" fill="#C9A84C" opacity="0.7"/>
+  <polygon points="84,104 87,100 84,96 81,100" fill="#C9A84C" opacity="0.7"/>
+  
+  <!-- Brand Name: RAMESHWAR -->
+  <text x="136" y="50" font-family="'Playfair Display', Georgia, serif" 
+        font-size="28" font-weight="700" letter-spacing="5" 
+        fill="url(#goldGrad)">RAMESHWAR</text>
+  
+  <!-- Decorative line -->
+  <line x1="136" y1="60" x2="370" y2="60" stroke="url(#goldGradLight)" stroke-width="1"/>
+  
+  <!-- Subtitle: TRADITIONAL WEAR -->
+  <text x="136" y="78" font-family="'Inter', system-ui, sans-serif" 
+        font-size="11" font-weight="500" letter-spacing="8" 
+        fill="#C9A84C" opacity="0.65">TRADITIONAL WEAR</text>
+  
+  <!-- Location text -->
+  <text x="136" y="96" font-family="'Inter', system-ui, sans-serif" 
+        font-size="8" font-weight="300" letter-spacing="4" 
+        fill="#C9A84C" opacity="0.35">EST. 9+ YEARS · BHAVNAGAR</text>
+  
+  <!-- Decorative right flourish -->
+  <path d="M 378 60 Q 368 40, 351 42 Q 361 48, 364 60 Q 361 72, 351 78 Q 368 80, 378 60 Z" 
+        fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.6"/>
+  <circle cx="378" cy="60" r="2" fill="#C9A84C" opacity="0.5"/>
+</svg>
